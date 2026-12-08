@@ -1,0 +1,51 @@
+#EXTM3U x-tvg-url="http://www.cdnas.asia:40090/u/y26o10f2/playback.xml" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}"
+#EXTINF:-1 tvg-id="内蒙古卫视SD" tvg-name="内蒙古卫视SD" tvg-logo="http://www.cdnas.asia:40090/u/y26o10f2/logo-pack/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86.png?v=d0f7fbd843" group-title="★ Favourites",内蒙古卫视SD
+http://27.10.73.47:8009/rtp/225.0.4.38:7980
+#EXTINF:-1 tvg-id="CCTV1" tvg-name="CCTV1" tvg-logo="http://www.cdnas.asia:40090/u/y26o10f2/logo-pack/CCTV1%E7%BB%BC%E5%90%88.png?v=1ef9d1cb5a" group-title="★ Favourites",CCTV1
+http://gaoyitv.6600.org:9901/tsfile/live/faacts/0001_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV4" tvg-name="CCTV4" tvg-logo="http://www.cdnas.asia:40090/u/y26o10f2/logo-pack/CCTV4%E4%B8%AD%E6%96%87%E5%9B%BD%E9%99%85.png?v=e0842824f4" group-title="★ Favourites",CCTV4
+http://gaoyitv.6600.org:9901/tsfile/live/faacts/0004_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV6" tvg-name="CCTV6" tvg-logo="http://www.cdnas.asia:40090/u/y26o10f2/logo-pack/CCTV6%E7%94%B5%E5%BD%B1.png?v=4bc407c60a" group-title="★ Favourites",CCTV6
+http://gaoyitv.6600.org:9901/tsfile/live/faacts/0006_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV7" tvg-name="CCTV7" tvg-logo="http://www.cdnas.asia:40090/u/y26o10f2/logo-pack/CCTV7%E5%9B%BD%E9%98%B2%E5%86%9B%E4%BA%8B.png?v=3e1af232ad" group-title="★ Favourites",CCTV7
+http://gaoyitv.6600.org:9901/tsfile/live/faacts/0007_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV8" tvg-name="CCTV8" tvg-logo="http://www.cdnas.asia:40090/u/y26o10f2/logo-pack/CCTV8%E7%94%B5%E8%A7%86%E5%89%A7.png?v=d71e3515e5" group-title="★ Favourites",CCTV8
+http://gaoyitv.6600.org:9901/tsfile/live/faacts/0008_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV10" tvg-name="CCTV10" tvg-logo="http://www.cdnas.asia:40090/u/y26o10f2/logo-pack/CCTV10%E7%A7%91%E6%95%99.png?v=8da96e3300" group-title="★ Favourites",CCTV10
+http://gaoyitv.6600.org:9901/tsfile/live/faacts/0010_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV12" tvg-name="CCTV12" tvg-logo="http://www.cdnas.asia:40090/u/y26o10f2/logo-pack/CCTV12%E7%A4%BE%E4%BC%9A%E4%B8%8E%E6%B3%95.png?v=496d87f42e" group-title="★ Favourites",CCTV12
+http://gaoyitv.6600.org:9901/tsfile/live/faacts/0012_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV13" tvg-name="CCTV13" tvg-logo="http://www.cdnas.asia:40090/u/y26o10f2/logo-pack/CCTV13%E6%96%B0%E9%97%BB.png?v=4d73c23a37" group-title="★ Favourites",CCTV13
+http://gaoyitv.6600.org:9901/tsfile/live/faacts/0013_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="北京卫视" tvg-name="北京卫视" tvg-logo="http://www.cdnas.asia:40090/u/y26o10f2/logo-pack/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%86.png?v=5b972b64c0" group-title="★ Favourites",北京卫视
+http://gaoyitv.6600.org:9901/tsfile/live/faacts/0122_2.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" tvg-logo="http://www.cdnas.asia:40090/u/y26o10f2/logo-pack/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%86.png?v=158fdd8ba0" group-title="★ Favourites",山东卫视
+http://gaoyitv.6600.org:9901/tsfile/live/faacts/0131_2.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 tvg-id="易中天品三国" tvg-name="易中天品三国" tvg-logo="http://www.cdnas.asia:40090/u/y26o10f2/logo-cache/199af97e9c266461f14c.jpg?v=1796391973615&from=source" group-title="★ Favourites",易中天品三国
+https://mursor.ottiptv.cc/yy/1354931498
+#EXTINF:-1 tvg-id="孙红雷经典电视剧-二炮手" tvg-name="孙红雷经典电视剧-二炮手" tvg-logo="http://www.cdnas.asia:40090/u/y26o10f2/logo-cache/d26512d80caa1d826e1a.jpg?v=1796391973615&from=source" group-title="★ Favourites",孙红雷经典电视剧-二炮手
+https://mursor.ottiptv.cc/yy/1354930964
+#EXTINF:-1 tvg-id="三国演义94年经典版" tvg-name="三国演义94年经典版" tvg-logo="http://www.cdnas.asia:40090/u/y26o10f2/logo-cache/bb2374f8d3714e11e08c.jpg?v=1796391973615&from=source" group-title="★ Favourites",三国演义94年经典版
+https://mursor.ottiptv.cc/yy/1354936241
+#EXTINF:-1 tvg-id="三国演义【1994】" tvg-name="三国演义【1994】" tvg-logo="http://www.cdnas.asia:40090/u/y26o10f2/logo-cache/853ff075ca1969b4d332.jpg?v=1796391973615&from=source" group-title="★ Favourites",三国演义【1994】
+https://mursor.ottiptv.cc/yy/1354930932
+#EXTINF:-1 tvg-id="大进军全集：红色系列电影" tvg-name="大进军全集：红色系列电影" tvg-logo="http://www.cdnas.asia:40090/u/y26o10f2/logo-cache/092ece85fe60204b34d8.jpg?v=1796391973615&from=source" group-title="★ Favourites",大进军全集：红色系列电影
+https://mursor.ottiptv.cc/yy/1382745083
+#EXTINF:-1 tvg-id="电影百团大战" tvg-name="电影百团大战" tvg-logo="http://www.cdnas.asia:40090/u/y26o10f2/logo-cache/ebcdeda0841c230f15eb.jpg?v=1796391973615&from=source" group-title="★ Favourites",电影百团大战
+https://mursor.ottiptv.cc/yy/1382736871
+#EXTINF:-1 tvg-id="抗日神片，燃爆抗战热血魂" tvg-name="抗日神片，燃爆抗战热血魂" tvg-logo="http://www.cdnas.asia:40090/u/y26o10f2/logo-cache/c1263d3f102d5b669ca7.jpg?v=1796391973615&from=source" group-title="★ Favourites",抗日神片，燃爆抗战热血魂
+https://mursor.ottiptv.cc/yy/1354926600
+#EXTINF:-1 tvg-id="弹幕天团 下饭神剧" tvg-name="弹幕天团 下饭神剧" tvg-logo="http://www.cdnas.asia:40090/u/y26o10f2/logo-cache/baa52e71c8c7a7b46469.jpg?v=1796509881532&from=source" group-title="★ Favourites",弹幕天团 下饭神剧
+https://mursor.ottiptv.cc/yy/23512910
+#EXTINF:-1 tvg-id="雍正王朝" tvg-name="雍正王朝" tvg-logo="http://www.cdnas.asia:40090/u/y26o10f2/logo-cache/ab97430a1b8b79a9d496.jpg?v=1796391973615&from=source" group-title="★ Favourites",雍正王朝
+https://mursor.ottiptv.cc/yy/1356043620
+#EXTINF:-1 tvg-id="经典抗战剧" tvg-name="经典抗战剧" tvg-logo="http://www.cdnas.asia:40090/u/y26o10f2/logo-cache/b171e9b733c2074ac724.jpg?v=1796582157831&from=source" group-title="★ Favourites",经典抗战剧
+https://mursor.ottiptv.cc/yy/1354555195
+#EXTINF:-1 tvg-id="【靓剑】乐乐陪看" tvg-name="【靓剑】乐乐陪看" tvg-logo="http://www.cdnas.asia:40090/u/y26o10f2/logo-cache/2a2654d0feab7ca8d6d5.jpg?v=1796509881532&from=source" group-title="★ Favourites",【靓剑】乐乐陪看
+https://mursor.ottiptv.cc/yy/1352946111
+#EXTINF:-1 tvg-id="纪晓岚" tvg-name="纪晓岚" tvg-logo="http://www.cdnas.asia:40090/u/y26o10f2/logo-cache/b097f20eaeac2c474d95.jpg?v=1796391973615&from=source" group-title="★ Favourites",纪晓岚
+https://mursor.ottiptv.cc/yy/1354143978
+#EXTINF:-1 tvg-id="宰相刘罗锅" tvg-name="宰相刘罗锅" tvg-logo="http://www.cdnas.asia:40090/u/y26o10f2/logo-cache/1c6c40387870793c186c.jpg?v=1796634175208&from=source" group-title="★ Favourites",宰相刘罗锅
+https://mursor.ottiptv.cc/yy/1353892468
+#EXTINF:-1 tvg-id="康熙微服私访记" tvg-name="康熙微服私访记" tvg-logo="http://www.cdnas.asia:40090/u/y26o10f2/logo-cache/15f530117ae2ee310330.jpg?v=1796391973615&from=source" group-title="★ Favourites",康熙微服私访记
+https://mursor.ottiptv.cc/yy/1352811698
