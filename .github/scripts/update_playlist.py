@@ -4,9 +4,10 @@ from pathlib import Path
 
 SOURCE_URL = "http://www.cdnas.asia:40090/u/y26o10f2/m3"
 PLAYLIST = Path("1.m3u")
+KU9_PLAYLIST = Path("1-ku9.m3u")
 
 def parse_entries(text):
-    lines = [line.strip() for line in text.replace("\r", "").split("\n") if line.strip()]
+    lines = [line.strip() for line in text.replace("\\r", "").split("\\n") if line.strip()]
     entries = []
     i = 0
     while i < len(lines):
@@ -36,7 +37,7 @@ def main():
             if key:
                 lookup[key] = url
 
-    lines = original.replace("\r", "").split("\n")
+    lines = original.replace("\\r", "").split("\\n")
     updated = []
     matches = 0
     i = 0
@@ -60,10 +61,19 @@ def main():
         else:
             i += 1
 
-    if matches == 0:
-        raise SystemExit("No stream URLs changed; keeping the existing playlist unchanged.")
-    PLAYLIST.write_text("\n".join(updated).rstrip() + "\n", encoding="utf-8")
-    print(f"Updated {matches} stream URL(s); kept the curated channel list and metadata.")
+    if matches:
+        PLAYLIST.write_text("\\n".join(updated).rstrip() + "\\n", encoding="utf-8")
+        print(f"Updated {matches} stream URL(s); kept the curated channel list and metadata.")
+    else:
+        print("No stream URLs changed.")
+
+    # Create a Ku9-friendly copy: keep all channel entries and URLs, simplify only the header.
+    current = PLAYLIST.read_text(encoding="utf-8-sig")
+    ku9_lines = current.replace("\\r", "").splitlines()
+    if ku9_lines:
+        ku9_lines[0] = "#EXTM3U"
+    KU9_PLAYLIST.write_text("\\n".join(ku9_lines).rstrip() + "\\n", encoding="utf-8")
+    print(f"Generated {KU9_PLAYLIST} with {len(parse_entries(KU9_PLAYLIST.read_text(encoding='utf-8')))} channels.")
 
 if __name__ == "__main__":
     main()
