@@ -5,6 +5,7 @@ from pathlib import Path
 SOURCE_URL = "http://www.cdnas.asia:40090/u/y26o10f2/m3"
 PLAYLIST = Path("1.m3u")
 KU9_PLAYLIST = Path("1-ku9.m3u")
+KU9_TXT_PLAYLIST = Path("1-ku9.txt")
 
 def parse_entries(text):
     lines = [line.strip() for line in text.replace("\\r", "").split("\\n") if line.strip()]
@@ -74,6 +75,21 @@ def main():
         ku9_lines[0] = "#EXTM3U"
     KU9_PLAYLIST.write_text("\\n".join(ku9_lines).rstrip() + "\\n", encoding="utf-8")
     print(f"Generated {KU9_PLAYLIST} with {len(parse_entries(KU9_PLAYLIST.read_text(encoding='utf-8')))} channels.")
+
+    # Also generate a simple TXT playlist for Ku9 compatibility testing.
+    txt_groups = {}
+    for info, url, name, tvg_name in parse_entries(current):
+        group_match = re.search(r'group-title="([^"]*)"', info)
+        group = group_match.group(1).strip() if group_match else "默认分组"
+        display_name = name or tvg_name
+        if display_name and url:
+            txt_groups.setdefault(group, []).append((display_name, url))
+    txt_lines = []
+    for group, items in txt_groups.items():
+        txt_lines.append(f"{group},#genre#")
+        txt_lines.extend(f"{name},{url}" for name, url in items)
+    KU9_TXT_PLAYLIST.write_text("\\n".join(txt_lines).rstrip() + "\\n", encoding="utf-8")
+    print(f"Generated {KU9_TXT_PLAYLIST} with {sum(len(items) for items in txt_groups.values())} channels.")
 
 if __name__ == "__main__":
     main()
