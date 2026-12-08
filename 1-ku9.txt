@@ -1,0 +1,26 @@
+★ Favourites,#genre#
+内蒙古卫视SD,http://27.10.73.47:8009/rtp/225.0.4.38:7980
+CCTV1,http://gaoyitv.6600.org:9901/tsfile/live/faacts/0001_1.m3u8?key=txiptv&playlive=1&authid=0
+CCTV4,http://gaoyitv.6600.org:9901/tsfile/live/faacts/0004_1.m3u8?key=txiptv&playlive=1&authid=0
+CCTV6,http://gaoyitv.6600.org:9901/tsfile/live/faacts/0006_1.m3u8?key=txiptv&playlive=1&authid=0
+CCTV7,http://gaoyitv.6600.org:9901/tsfile/live/faacts/0007_1.m3u8?key=txiptv&playlive=1&authid=0
+CCTV8,http://gaoyitv.6600.org:9901/tsfile/live/faacts/0008_1.m3u8?key=txiptv&playlive=1&authid=0
+CCTV10,http://gaoyitv.6600.org:9901/tsfile/live/faacts/0010_1.m3u8?key=txiptv&playlive=1&authid=0
+CCTV12,http://gaoyitv.6600.org:9901/tsfile/live/faacts/0012_1.m3u8?key=txiptv&playlive=1&authid=0
+CCTV13,http://gaoyitv.6600.org:9901/tsfile/live/faacts/0013_1.m3u8?key=txiptv&playlive=1&authid=0
+北京卫视,http://gaoyitv.6600.org:9901/tsfile/live/faacts/0122_2.m3u8?key=txiptv&playlive=0&authid=0
+山东卫视,http://gaoyitv.6600.org:9901/tsfile/live/faacts/0131_2.m3u8?key=txiptv&playlive=0&authid=0
+易中天品三国,https://mursor.ottiptv.cc/yy/1354931498
+孙红雷经典电视剧-二炮手,https://mursor.ottiptv.cc/yy/1354930964
+三国演义94年经典版,https://mursor.ottiptv.cc/yy/1354936241
+三国演义【1994】,https://mursor.ottiptv.cc/yy/1354930932
+大进军全集：红色系列电影,https://mursor.ottiptv.cc/yy/1382745083
+电影百团大战,https://mursor.ottiptv.cc/yy/1382736871
+抗日神片，燃爆抗战热血魂,https://mursor.ottiptv.cc/yy/1354926600
+弹幕天团 下饭神剧,https://mursor.ottiptv.cc/yy/23512910
+雍正王朝,https://mursor.ottiptv.cc/yy/1356043620
+经典抗战剧,https://mursor.ottiptv.cc/yy/1354555195
+【靓剑】乐乐陪看,https://mursor.ottiptv.cc/yy/1352946111
+纪晓岚,https://mursor.ottiptv.cc/yy/1354143978
+宰相刘罗锅,https://mursor.ottiptv.cc/yy/1353892468
+康熙微服私访记,https://mursor.ottiptv.cc/yy/1352811698
